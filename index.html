@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Profile Card Root -->
+    <article data-testid="test-profile-card">
+      <header>
+        <figure>
+          <img
+            src="assets/portrait-young-woman-smiling-isolated.jpg"
+            alt="Portrait of a smiling young woman"
+            class="profile-image"
+            id="userAvatar"
+            data-testid="test-user-avatar"
+          />
+          <figcaption>
+            <label for="avatarUpload" class="upload-btn">+</label>
+            <input type="file" id="avatarUpload" accept="image/*" style="display: none;">
+          </figcaption>
+        </figure>
+        <h2 data-testid="test-user-name">Jane Doe</h2>
+        <p data-testid="test-user-bio">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem soluta
+          magnam laudantium sed delectus. Eligendi ullam rerum dolorum rem
+          voluptate velit sapiente, ad nihil recusandae, totam provident
+          deserunt nisi laborum.
+        </p>
+      </header>
+
+      <!-- Social Links Section-->
+      <section>
+        <nav>
+          <ul data-testid="test-user-social-links">
+            <li>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+              >
+                <img src="assets/linkedin.png" alt="LinkedIn" />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+              >
+                <img src="assets/twitter.png" alt="Twitter" />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-instagram"
+              >
+                <img src="assets/instagram.png" alt="Instagram" />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+              >
+                <img src="assets/github.png" alt="GitHub" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <!-- Hobbies Section-->
+      <section>
+        <h3>Hobbies</h3>
+        <ul data-testid="test-user-hobbies">
+          <li>Cooking</li>
+          <li>Running</li>
+          <li>Dancing</li>
+        </ul>
+      </section>
+
+      <!-- Dislikes Section-->
+      <section>
+        <h3>Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>Noise</li>
+          <li>Dishonesty</li>
+          <li>Procrastination</li>
+        </ul>
+      </section>
+
+      <!-- Current Time Section-->
+      <section>
+        <p data-testid="test-user-time" id="user-time"></p>
+      </section>
+    </article>
+
+    <script src="script.js"></script>
+  </body>
+</html>
